@@ -100,7 +100,7 @@ importers:
         version: 1.4.0(react@19.3.1)
       react-parallax-tilt:
         specifier: ^1.7.284
-        version: 1.7.361(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.7.363(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       sharp:
         specifier: ^0.34.4
         version: 0.34.5
@@ -842,8 +842,8 @@ packages:
     resolution: {integrity: sha512-Q/N6JNWvIvPnLDvjlE1OUBLPQHH6l3CltCEsHIujp45zQUSSh8K+gHnaEX45yAT1nyngnINhvWtzN+Nb9D8RAQ==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/runtime@7.29.15':
-    resolution: {integrity: sha512-304gsbbGVmQc+cNGHzwHBlqepYdWLKj3VXCQBGt/EGcV7PUPfKI7kAUNW1FZEOCwlQiLvQjg1JEaAlRQ616h+Q==}
+  '@babel/runtime@7.29.16':
+    resolution: {integrity: sha512-LKBjGopxrQE0aFucNL69OyyyF143MOWUULEOftU3oCgyD35Sy84UUpVnt/sNvTb7ZmCyALSt7om+fojlW35zYQ==}
     engines: {node: '>=6.9.0'}
 
   '@babel/runtime@7.29.2':
@@ -5505,8 +5505,8 @@ packages:
       react-loadable: '*'
       webpack: '>=4.41.1 || 5.x'
 
-  react-parallax-tilt@1.7.361:
-    resolution: {integrity: sha512-fq3W0duU0lVE6Ks8vYjP756f6YcJ04Em03y4UYAEx1XMQKQX5DNeylitOO0ObSZUYrLciFjBalsM/7cNpgydnA==}
+  react-parallax-tilt@1.7.363:
+    resolution: {integrity: sha512-/RI2pt5bp+tDffjTxyPZi/w8FP1g09Dd1a1gf6CZ//FQZhNK3OTohs8dD7H6y3+TLSI9yBDZAEutx8ntOsL6sw==}
     peerDependencies:
       react: ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -7399,7 +7399,7 @@ snapshots:
 
   '@babel/runtime@7.28.4': {}
 
-  '@babel/runtime@7.29.15': {}
+  '@babel/runtime@7.29.16': {}
 
   '@babel/runtime@7.29.2': {}
 
@@ -9415,7 +9415,7 @@ snapshots:
 
   '@slorber/react-helmet-async@1.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@babel/runtime': 7.29.15
+      '@babel/runtime': 7.29.16
       invariant: 2.2.4
       prop-types: 15.8.1
       react: 19.3.1
@@ -13546,7 +13546,7 @@ snapshots:
       react-loadable: '@docusaurus/react-loadable@6.0.0(react@19.3.1)'
       webpack: 5.102.1(@swc/core@1.13.5)(postcss@8.5.6)
 
-  react-parallax-tilt@1.7.361(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-parallax-tilt@1.7.363(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
